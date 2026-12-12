@@ -24,7 +24,7 @@
 	  <Content Update="appsettings*.json" CopyToPublishDirectory="Never" />
   </ItemGroup>
   <ItemGroup>
-	  <PackageReference Include="Microsoft.AspNetCore.Mvc.NewtonsoftJson" Version="10.0.15" />
+	  <PackageReference Include="Microsoft.AspNetCore.Mvc.NewtonsoftJson" Version="10.0.16" />
 	  <PackageReference Include="Microsoft.AspNetCore.SignalR.Protocols.NewtonsoftJson" Version="11.0.0" />
 	  <PackageReference Include="Microsoft.Data.SqlClient" Version="8.0.0" />
 	  <PackageReference Include="Microsoft.Extensions.Hosting.WindowsServices" Version="11.0.0" />
